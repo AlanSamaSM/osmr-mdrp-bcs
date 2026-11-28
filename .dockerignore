@@ -1,0 +1,4 @@
+# La imagen solo necesita requirements.txt; el código se monta como volumen
+# (ver docker-compose.yml). Esto evita enviar ~200 MB de contexto al construir.
+*
+!requirements.txt

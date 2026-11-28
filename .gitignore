@@ -1,0 +1,41 @@
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Entorno local
+.env
+.env.*
+
+# Claude Code (configuración local)
+.claude/settings.local.json
+
+# Salidas generadas por reproduce.sh
+# Las corridas nuevas van a results/experiments/<fecha>_<objetivo>/;
+# solo se versionan las corridas de referencia del artículo.
+results/logs/
+results/circuity_*/
+results/simulation_results.csv
+results/experiments/*
+!results/experiments/20261023_232220_euclid/
+!results/experiments/20261023_233115_osrm/
+!results/experiments/20261024_euclid_kappa/
+!results/experiments/20261024_repro_check/
+!results/experiments/20261024_timing_S1_baja/
+!results/experiments/20261024_timing_S2_moderada/
+!results/experiments/20261024_timing_S3_media/
+!results/experiments/20261024_timing_S4_alta/
+!results/experiments/20261024_updfirst_osrm/
